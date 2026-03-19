@@ -1,0 +1,17 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Data
+data/
+*.csv
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
